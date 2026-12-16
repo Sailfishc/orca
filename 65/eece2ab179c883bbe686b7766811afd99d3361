@@ -1,0 +1,65 @@
+src/renderer/src/lib/agent-catalog/agent-catalog-entries-secondary.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 158-163
+  s_76fff4ec6f471e::t_46f3971c8e4911 157
+src/renderer/src/i18n/locales/de.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 3885
+src/renderer/src/i18n/locales/ru.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 4083
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 3885
+src/shared/agent-status/identity/agent-kind.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 55-56
+docs/site/content/docs/agents/supported.mdx
+  s_76fff4ec6f471e::t_7345f1ccfe218f 56
+mobile/src/test-support/mobile-agent-icon-assets-node.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 45-46
+src/renderer/src/i18n/locales/fr.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 3523
+src/renderer/src/i18n/locales/ja.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 2844
+src/renderer/src/components/agent/icons/agent-favicon-assets.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 33,71
+src/renderer/src/i18n/locales/es.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 2900
+src/renderer/src/i18n/locales/pt.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 5179
+src/renderer/src/i18n/locales/tr.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 3885
+mobile/src/components/icons/mobile-agent-icon-assets.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 47
+src/renderer/src/i18n/locales/zh.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 2844
+src/renderer/src/i18n/locales/ko.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 2844
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 346
+src/shared/agent-launch/catalog/tui-agent-selection.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 71-72
+src/renderer/src/i18n/locales/en.json
+  s_76fff4ec6f471e::t_7345f1ccfe218f 3900
+src/shared/agent-launch/catalog/tui-agent.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 49
+src/shared/telemetry/schemas/telemetry-property-schemas.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 58
+src/shared/agent-launch/catalog/tui-agent-display-names.ts
+  s_76fff4ec6f471e::t_7345f1ccfe218f 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "65eece2ab179c883bbe686b7766811afd99d3361",
+  "prompts": {},
+  "sessions": {
+    "s_76fff4ec6f471e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d6a-baab-75e3-9753-0b52620f7f57",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7345f1ccfe218f": 1
+  }
+}
