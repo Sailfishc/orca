@@ -1,0 +1,117 @@
+src/main/runtime/agent-session/naming/structured-chat-naming-runtime.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 108
+src/shared/agent-session/lifecycle/launch/agent-session-setup-commands.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 129-133
+src/shared/bots/bot-skill-projects.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 54
+src/main/acp/acp-dialects/areal-dialect.ts
+  s_76fff4ec6f471e::t_cc918675cf6529 18-21,26-28
+  s_76fff4ec6f471e::t_9632ea919002ea 1-17,22-25,29-37,39,44,46-63
+  s_76fff4ec6f471e::t_aadabba0b571c9 41
+  s_76fff4ec6f471e::t_535ff08eea323b 38,40,42-43,45
+src/renderer/src/i18n/locales/zh.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 34874
+src/renderer/src/i18n/locales/pt.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 35487
+src/shared/agent-launch/installation/agent-cli-product-names.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 23
+src/renderer/src/i18n/locales/fr.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 35482
+src/shared/native-chat/input/commands/native-chat-agent-profiles.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 165-170
+src/renderer/src/i18n/locales/ko.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 34882
+src/main/acp/launch/acp-launch-registry.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 52,219
+src/main/acp/timeline/acp-tool-timeline.test.ts
+  s_76fff4ec6f471e::t_cc918675cf6529 46-68
+  s_76fff4ec6f471e::t_d3a0c14e1e3d38 7
+src/renderer/src/i18n/locales/zh-Hant.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 34879
+src/renderer/src/i18n/locales/es.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 35482
+src/main/acp/acp-dialects/areal-dialect.test.ts
+  s_76fff4ec6f471e::t_d3a0c14e1e3d38 1-14,18-22,26-28,33-36,41-47
+  s_76fff4ec6f471e::t_8d54f934531d79 37-40
+  s_76fff4ec6f471e::t_cc918675cf6529 15-17,23-25,31-32
+  s_76fff4ec6f471e::t_36e094cc5c3527 29-30
+src/shared/agent-launch/installation/agent-cli-update.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 26
+src/renderer/src/i18n/locales/ja.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 34874
+src/main/agent-cli-update/agent-cli-update-agents.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 269-282
+src/renderer/src/i18n/locales/de.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 34871
+docs/site/content/docs/agents/supported.mdx
+  s_76fff4ec6f471e::t_414b05d28306a5 56
+src/shared/agent-launch/permissions/agent-chat-permission-support.test.ts
+  s_76fff4ec6f471e::t_d3a0c14e1e3d38 37
+  s_76fff4ec6f471e::t_86469b152e2ba7 60
+src/main/agent-cli-update/agent-cli-update-agents.test.ts
+  s_76fff4ec6f471e::t_d3a0c14e1e3d38 280-301
+src/main/areal/areal-acp-launch-spec.ts
+  s_76fff4ec6f471e::t_9632ea919002ea 1-3,5-26,35-52,54-63,67-73,79-112
+  s_76fff4ec6f471e::t_cc918675cf6529 74-78
+  s_76fff4ec6f471e::t_e529428fa8e5e1 27-34,53
+  s_76fff4ec6f471e::t_d3a0c14e1e3d38 4,64-66
+src/renderer/src/i18n/locales/en.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 34979
+src/main/areal/areal-acp-launch-spec.test.ts
+  s_76fff4ec6f471e::t_41585913dd8f38 6,8,12,17-22,39-42,54-74,94
+  s_76fff4ec6f471e::t_8c634a8ab8eb89 1-5,7,9-11,13-16,30,38,43-47,49-53,75-83,87-93,106-120
+  s_76fff4ec6f471e::t_e529428fa8e5e1 48
+  s_76fff4ec6f471e::t_cc918675cf6529 23-29,31-37,84-86,95-105
+src/renderer/src/i18n/locales/ru.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 36085
+src/renderer/src/i18n/locales/tr.json
+  s_76fff4ec6f471e::t_e610ab058e1f3f 34899
+src/shared/bots/bot-agents.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 32
+src/renderer/src/components/agent-cli-update/agent-cli-product-name.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 54-55
+src/main/bots/bot-session-instructions-each-start.test.ts
+  s_76fff4ec6f471e::t_d3a0c14e1e3d38 46
+src/shared/agent-launch/permissions/agent-chat-permission-support.ts
+  s_76fff4ec6f471e::t_414b05d28306a5 58,99
+src/renderer/src/i18n/en-runtime-required.json
+  s_76fff4ec6f471e::t_cdafa69867a34b 43
+src/shared/agent-session/options/model-catalog/agent-model-catalog-ownership.ts
+  s_1faeb0ad41d745::t_33b37f1107c0d9 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ed76bb7502238047923b681a887d481423db85b8",
+  "prompts": {},
+  "sessions": {
+    "s_1faeb0ad41d745": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d81-067e-7d90-97c1-7c4995c9d309",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    },
+    "s_76fff4ec6f471e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d6a-baab-75e3-9753-0b52620f7f57",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_414b05d28306a5": 1,
+    "t_41585913dd8f38": 3,
+    "t_8c634a8ab8eb89": 1,
+    "t_8d54f934531d79": 3,
+    "t_9632ea919002ea": 1,
+    "t_aadabba0b571c9": 3,
+    "t_cc918675cf6529": 1,
+    "t_d3a0c14e1e3d38": 1,
+    "t_e529428fa8e5e1": 2,
+    "t_e610ab058e1f3f": 3
+  }
+}
