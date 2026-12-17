@@ -1,0 +1,22 @@
+docs/site/content/docs/agents/supported.mdx
+  s_48f6d425ad3a9c::t_2c2668b8bf54ff 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eb0f89fdde96abb843a5ee8630224c59808ef7dc",
+  "prompts": {},
+  "sessions": {
+    "s_48f6d425ad3a9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283bb-bd18-73f3-bd1b-dfbb6456f57b",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c2668b8bf54ff": 1
+  }
+}
