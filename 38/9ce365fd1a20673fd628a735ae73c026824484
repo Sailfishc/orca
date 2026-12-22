@@ -1,0 +1,26 @@
+src/renderer/src/lib/agent-catalog/agent-catalog-entries-secondary.ts
+  s_bbf883417b908a::t_9a10ba15b119c6 160
+src/shared/agent-launch/catalog/tui-agent-config.ts
+  s_bbf883417b908a::t_9a10ba15b119c6 346
+docs/site/content/docs/agents/supported.mdx
+  s_bbf883417b908a::t_9a10ba15b119c6 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "389ce365fd1a20673fd628a735ae73c026824484",
+  "prompts": {},
+  "sessions": {
+    "s_bbf883417b908a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e84-d59c-7790-99e4-f45561f56f3b",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9a10ba15b119c6": 1
+  }
+}
