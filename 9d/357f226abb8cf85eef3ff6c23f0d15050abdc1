@@ -1,0 +1,32 @@
+src/main/acp/acp-dialects/hermes-dialect.ts
+  s_9a050ab8b6fe96::t_fb50b54c6eb2b7 108
+src/shared/agent-session/options/model-catalog/structured-agent-session-discovered-model.test.ts
+  s_9a050ab8b6fe96::t_c14c1619e3bf1e 5-8,12-13
+  s_9a050ab8b6fe96::t_e898cf05651469 9-11
+src/shared/agent-session/options/model-catalog/agent-model-catalog-ownership.ts
+  s_9a050ab8b6fe96::t_fb50b54c6eb2b7 46
+src/main/acp/discovery/acp-listing-session-models.test.ts
+  s_9a050ab8b6fe96::t_c14c1619e3bf1e 149,151-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "9d357f226abb8cf85eef3ff6c23f0d15050abdc1",
+  "prompts": {},
+  "sessions": {
+    "s_9a050ab8b6fe96": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c7a-0b16-7c01-8082-029e39abed8c",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "成易 <chengyi.zc@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_977587617c76be": 2,
+    "t_c14c1619e3bf1e": 2,
+    "t_e898cf05651469": 2,
+    "t_fb50b54c6eb2b7": 2
+  }
+}
